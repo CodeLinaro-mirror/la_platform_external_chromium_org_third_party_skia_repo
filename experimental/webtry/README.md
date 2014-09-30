@@ -8,9 +8,10 @@ immediately. To make sandboxing easier this must be built w/GPU off.
 Running Locally
 ===============
 
-    $ GYP_GENERATORS=ninja  ./gyp_skia  gyp/webtry.gyp gyp/most.gyp -Dskia_gpu=0
+    $ GYP_GENERATORS=ninja ./gyp_skia gyp/webtry.gyp gyp/most.gyp -Dskia_gpu=0
     $ ninja -C out/Debug webtry
     $ cd experimental/webtry
+    $ go get -d
     $ go build webtry.go
     $ ./webtry
 
@@ -90,5 +91,4 @@ Third Party Code
 ----------------
 
   * res/js/polyfill.js - Various JS polyfill libraries. To rebuild or update
-    see polyfill/README.md.
-
+    see poly/README.md.
