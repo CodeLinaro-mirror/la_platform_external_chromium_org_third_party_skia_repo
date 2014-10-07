@@ -3593,7 +3593,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14480506484412098285
+          4724438818335593457
         ]
       ], 
       "reviewed-by-human": true
@@ -4484,6 +4484,15 @@
         2146
       ], 
       "reviewed-by-human": false
+    }, 
+    "dftext_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          14401469220043265626
+        ]
+      ], 
+      "reviewed-by-human": true
     }, 
     "discard_gpu.png": {
       "allowed-digests": [
@@ -11716,7 +11725,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1607410104402857907
+          13521670799445673689
         ]
       ], 
       "reviewed-by-human": true
