@@ -9,16 +9,22 @@ immediately. To make sandboxing easier this must be built w/GPU off.
 Running Locally
 ===============
 
-    $ GYP_GENERATORS=ninja ./gyp_skia gyp/webtry.gyp gyp/most.gyp -Dskia_gpu=0
-    $ ninja -C out/Debug webtry
+One time setup:
+
+    $ export SKIA_ROOT=path_to_your_skia_source
+    $ export WEBTRY_INOUT=path_to_a_writeable_directory
+    $ mkdir -p $WEBTRY_INOUT
+
+Then, to run:
+
     $ cd experimental/webtry
     $ go get -d
-    $ go build webtry.go
+    $ ./build
     $ ./webtry
 
 Then visit http://localhost:8000 in your browser.
 
-Only tested under linux, doubtful it will work on other platforms.
+Only tested under linux and MacOS, doubtful it will work on other platforms.
 
 
 Server Setup
@@ -46,8 +52,10 @@ Do the first time
 The following things only need to be done once.
 
 1. SSH into the server as default.
-
-2. sudo apt-get install git schroot debootstrap
+2. sudo apt-get install git
+3. git clone https://skia.googlesource.com/skia
+4. cd ~/skia/experimental/webtry/setup
+5. ./webtry_setup.sh
 
 3. Add the following to the /etc/schroot/minimal/fstab:
 
@@ -75,7 +83,7 @@ This means that monit will poll every two seconds that our application is up and
 8. Set the TCP keepalive. For more info see:
    https://developers.google.com/cloud-sql/docs/gce-access
 
-    sudo bash -c 'echo 60 > /proc/sys/net/ipv4/tcp_keepalive_time'
+    sudo sh -c 'echo 60 > /proc/sys/net/ipv4/tcp_keepalive_time'
 
 To update the code
 ==================

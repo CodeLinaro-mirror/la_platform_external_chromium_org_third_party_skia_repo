@@ -148,7 +148,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17598662146761915222
+          1526268471177155551
         ]
       ], 
       "ignore-failure": false, 
@@ -319,7 +319,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          13043841266956948959
+          1501313246654291462
         ]
       ], 
       "ignore-failure": false, 
@@ -5032,7 +5032,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          6930594261089573842
+          9154784492251673585
         ]
       ], 
       "reviewed-by-human": true
@@ -5140,7 +5140,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1683602642474003356
+          3983305356664969087
         ]
       ], 
       "reviewed-by-human": true
@@ -5248,7 +5248,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          11323802454873808645
+          10362388166740403014
         ]
       ], 
       "reviewed-by-human": true
@@ -7900,7 +7900,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16278344162205895265
+          2312624822061919118
         ]
       ], 
       "reviewed-by-human": true
@@ -9554,7 +9554,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          8148623670954566533
+          3558248687285610866
         ]
       ], 
       "ignore-failure": false, 
@@ -10356,11 +10356,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          9812993713815487791
+          16271637167989743463
         ]
-      ], 
-      "bugs": [
-        1578
       ], 
       "reviewed-by-human": true
     }, 
@@ -10591,7 +10588,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          5229191514367865056
+          17584525476237622529
         ]
       ], 
       "reviewed-by-human": true
@@ -10946,11 +10943,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          2992375879142624268
+          11302360056092717723
         ]
-      ], 
-      "bugs": [
-        1578
       ], 
       "reviewed-by-human": true
     }, 
@@ -11036,105 +11030,120 @@
       ], 
       "reviewed-by-human": false
     }, 
+    "multipicturedraw_biglayer_simple_angle.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          7767165764053419918
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "multipicturedraw_biglayer_tiled_angle.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          18360299419288544687
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
     "multipicturedraw_invpathclip_simple_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17287639956046803338
+          14825176176656111174
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_invpathclip_tiled_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          8850164348354363393
+          2098839240856311891
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_noclip_simple_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          9121382299391264577
+          579116527982302365
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_noclip_tiled_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          11695898540945930296
+          17738722464731208969
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_pathclip_simple_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          2845576788353783281
+          1027129624741630233
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_pathclip_tiled_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          11211712352447365565
+          8958785048052626606
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rectclip_simple_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          6388754610233777743
+          8857324920392996150
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rectclip_tiled_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          8396932509075294070
+          17320703428375130370
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rrectclip_simple_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          5815720514657918820
+          15658984906998822552
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rrectclip_tiled_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          13123455672052131213
+          17820913593613496819
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_sierpinski_simple_angle.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          11594688387107019920
+          12732137969509744346
         ]
-      ], 
-      "bugs": [
-        2979
       ], 
       "reviewed-by-human": true
     }, 
@@ -11142,11 +11151,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17578222270818295881
+          9701156115419658541
         ]
-      ], 
-      "bugs": [
-        2979
       ], 
       "reviewed-by-human": true
     }, 
@@ -15631,7 +15637,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17681872747273719749
+          6289588304965860400
         ]
       ], 
       "ignore-failure": false, 
@@ -15734,7 +15740,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          12726014549462824316
+          4084673168073267457
         ]
       ], 
       "ignore-failure": false, 

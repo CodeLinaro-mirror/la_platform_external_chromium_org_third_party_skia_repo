@@ -89,13 +89,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14760033689012826769
+          11458756739662639254
         ]
       ], 
-      "bugs": [
-        1578
-      ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "aarectmodes_8888.png": {
       "allowed-digests": [
@@ -113,7 +110,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1146375027159957531
+          5026092757857652816
         ]
       ], 
       "ignore-failure": false, 
@@ -123,7 +120,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          6379613855638636955
+          11350550014829151063
         ]
       ], 
       "ignore-failure": false, 
@@ -252,7 +249,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          8274897023630205151
+          12185656758098875868
         ]
       ], 
       "reviewed-by-human": true
@@ -270,7 +267,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1761278230894790045
+          2893684135042278491
         ]
       ], 
       "reviewed-by-human": true
@@ -279,7 +276,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1761278230894790045
+          2893684135042278491
         ]
       ], 
       "reviewed-by-human": true
@@ -417,7 +414,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16508684429113109899
+          7934149381931836538
         ]
       ], 
       "reviewed-by-human": true
@@ -850,13 +847,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          9867627344966414537
+          14312149710266134937
         ]
       ], 
-      "bugs": [
-        2762
-      ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "blend_gpu.png": {
       "allowed-digests": [
@@ -907,10 +901,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          7279256031086971938
+          14565713740382103170
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "blurquickreject_565.png": {
       "allowed-digests": [
@@ -2648,7 +2642,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          158195814517883351
+          7131542388321120580
         ]
       ], 
       "reviewed-by-human": true
@@ -2684,10 +2678,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          10426400083921889194
+          17479474044354893809
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "blurroundrect-WH[100x100]-unevenCorners_565.png": {
       "allowed-digests": [
@@ -2756,7 +2750,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          9323354551120439554
+          16999601652961192407
         ]
       ], 
       "reviewed-by-human": true
@@ -3813,7 +3807,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          8097997023778848191
+          16919241551504461751
         ]
       ], 
       "reviewed-by-human": true
@@ -3831,7 +3825,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          9084880565837755264
+          9670460045734978226
         ]
       ], 
       "reviewed-by-human": true
@@ -3840,7 +3834,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17768595575576867230
+          2480608549233938981
         ]
       ], 
       "reviewed-by-human": true
@@ -3885,7 +3879,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          8180502121217066191
+          18065697320787474123
         ]
       ], 
       "reviewed-by-human": true
@@ -3903,7 +3897,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1059511820934474761
+          12982677873991238277
         ]
       ], 
       "reviewed-by-human": true
@@ -3912,7 +3906,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          15952923770779117335
+          1686178207945206261
         ]
       ], 
       "reviewed-by-human": true
@@ -4004,7 +3998,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          4792118895672570848
+          14464479272711596257
         ]
       ], 
       "reviewed-by-human": true
@@ -4022,7 +4016,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          9807676647004956667
+          12376997733881428625
         ]
       ], 
       "reviewed-by-human": true
@@ -4031,7 +4025,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          3010580829471563399
+          12820518615173593953
         ]
       ], 
       "reviewed-by-human": true
@@ -5032,7 +5026,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14484858848664747251
+          11343495394983612906
         ]
       ], 
       "ignore-failure": false, 
@@ -6143,7 +6137,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          15147463239787661010
+          9197731100870307172
         ]
       ], 
       "reviewed-by-human": true
@@ -6152,10 +6146,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          15147463239787661010
+          9197731100870307172
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "fontmgr_iter_565.png": {
       "allowed-digests": [
@@ -7666,13 +7660,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1085590255436271494
+          16129121813435312029
         ]
       ], 
-      "bugs": [
-        1578
-      ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "hairmodes_8888.png": {
       "allowed-digests": [
@@ -7690,7 +7681,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          974999507980407411
+          9708117307436144318
         ]
       ], 
       "ignore-failure": true, 
@@ -7700,11 +7691,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14247877693672647204
+          9832894551402300259
         ]
-      ], 
-      "bugs": [
-        1655
       ], 
       "ignore-failure": true, 
       "reviewed-by-human": true
@@ -8337,13 +8325,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          12271636760963423766
+          2706716911241639781
         ]
       ], 
-      "bugs": [
-        1578
-      ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "lerpmode_8888.png": {
       "allowed-digests": [
@@ -8361,7 +8346,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1889599541186254424
+          544795776503597455
         ]
       ], 
       "reviewed-by-human": true
@@ -8370,11 +8355,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          7255273740487203408
+          3484111703141212082
         ]
-      ], 
-      "bugs": [
-        1578
       ], 
       "reviewed-by-human": true
     }, 
@@ -8526,9 +8508,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          15721345070217154235
+          2165396845094934696
         ]
-      ]
+      ], 
+      "reviewed-by-human": true
     }, 
     "lumafilter_8888.png": {
       "allowed-digests": [
@@ -8542,7 +8525,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14694204158057728253
+          4740758131877951086
         ]
       ], 
       "reviewed-by-human": true
@@ -8551,7 +8534,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          9645881182143954138
+          11696269093170011678
         ]
       ], 
       "reviewed-by-human": true
@@ -8827,13 +8810,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          2595933616904054518
+          6489129061840693694
         ]
       ], 
-      "bugs": [
-        1578
-      ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "modecolorfilters_8888.png": {
       "allowed-digests": [
@@ -8851,7 +8831,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          10690075085961116152
+          15954233068969828611
         ]
       ], 
       "ignore-failure": false, 
@@ -8861,7 +8841,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          10690075085961116152
+          15954233068969828611
         ]
       ], 
       "ignore-failure": false, 
@@ -8903,6 +8883,78 @@
       ], 
       "reviewed-by-human": true
     }, 
+    "multipicturedraw_biglayer_simple_565.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          4047684412278709010
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "multipicturedraw_biglayer_simple_8888.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          13864320304677671221
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "multipicturedraw_biglayer_simple_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          5759996456935337062
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "multipicturedraw_biglayer_simple_msaa4.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          5608037073084067538
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "multipicturedraw_biglayer_tiled_565.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          11958273939271707893
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "multipicturedraw_biglayer_tiled_8888.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          7864648171426576160
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "multipicturedraw_biglayer_tiled_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          12209285967122486821
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "multipicturedraw_biglayer_tiled_msaa4.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          9181671762987665490
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
     "multipicturedraw_invpathclip_simple_565.png": {
       "allowed-digests": [
         [
@@ -8925,19 +8977,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1799022373381634937
+          3970157882425001225
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_invpathclip_simple_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16072650776783849785
+          5025819786388360389
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_invpathclip_tiled_565.png": {
       "allowed-digests": [
@@ -8961,19 +9013,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16949296854614739341
+          14830198538788409359
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_invpathclip_tiled_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16870762334260965145
+          8976069822313614115
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_noclip_simple_565.png": {
       "allowed-digests": [
@@ -8997,19 +9049,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          10168290996640020029
+          12702955669588548786
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_noclip_simple_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17974959293136356721
+          15719701002155670724
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_noclip_tiled_565.png": {
       "allowed-digests": [
@@ -9033,19 +9085,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          7647115313085356918
+          8938489208893566837
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_noclip_tiled_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          18294645664025061405
+          2368597239747799020
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_pathclip_simple_565.png": {
       "allowed-digests": [
@@ -9069,19 +9121,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          6876146362791096301
+          15350829853201248540
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_pathclip_simple_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          672013974639373790
+          1744229699165876482
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_pathclip_tiled_565.png": {
       "allowed-digests": [
@@ -9105,19 +9157,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          407121617914140822
+          6764747592755943168
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_pathclip_tiled_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17107111279642959699
+          7818712306349586948
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rectclip_simple_565.png": {
       "allowed-digests": [
@@ -9141,19 +9193,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          13019697501260947975
+          3962643805426300357
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rectclip_simple_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14977913019013260327
+          18106125792194373653
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rectclip_tiled_565.png": {
       "allowed-digests": [
@@ -9177,19 +9229,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          5641947831670404346
+          17768892597544626194
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rectclip_tiled_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          937225195420941057
+          10635235930090524920
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rrectclip_simple_565.png": {
       "allowed-digests": [
@@ -9213,19 +9265,19 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16646836410262782197
+          2796317029130981452
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rrectclip_simple_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          18100820390850075519
+          4303825090513162023
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rrectclip_tiled_565.png": {
       "allowed-digests": [
@@ -9249,25 +9301,25 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          2574095166522288827
+          11052985845861636650
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_rrectclip_tiled_msaa4.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          8955432419196193693
+          17976598257481483151
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "multipicturedraw_sierpinski_simple_565.png": {
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          11644295976782176432
+          8776246527002987244
         ]
       ], 
       "reviewed-by-human": true
@@ -9276,7 +9328,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          15848231028177105193
+          3106140989036002287
         ]
       ], 
       "reviewed-by-human": true
@@ -9285,11 +9337,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          12215154048185637848
+          10792051826018298457
         ]
-      ], 
-      "bugs": [
-        2979
       ], 
       "reviewed-by-human": true
     }, 
@@ -9297,11 +9346,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          13170998890626682042
+          14693909482358255297
         ]
-      ], 
-      "bugs": [
-        2979
       ], 
       "reviewed-by-human": true
     }, 
@@ -9309,7 +9355,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16121826786571656052
+          7661754966533239007
         ]
       ], 
       "reviewed-by-human": true
@@ -9318,7 +9364,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1046298969627112289
+          11584702396639674615
         ]
       ], 
       "reviewed-by-human": true
@@ -9327,11 +9373,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          4826414779428449079
+          3808192963466091005
         ]
-      ], 
-      "bugs": [
-        2979
       ], 
       "reviewed-by-human": true
     }, 
@@ -9339,11 +9382,8 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          4076965846757577309
+          8556564965175012711
         ]
-      ], 
-      "bugs": [
-        2979
       ], 
       "reviewed-by-human": true
     }, 
@@ -11565,7 +11605,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          8411590397840305868
+          590591673143621095
         ]
       ], 
       "reviewed-by-human": true
@@ -11599,10 +11639,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14741463111103498316
+          4807547432861546230
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "spritebitmap_565.png": {
       "allowed-digests": [
@@ -13041,7 +13081,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          9091807513339597757
+          3815243118648106023
         ]
       ], 
       "reviewed-by-human": true
@@ -13059,7 +13099,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          3259542057496795230
+          10006734138077464282
         ]
       ], 
       "reviewed-by-human": true
@@ -13068,7 +13108,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17330165520408407412
+          9458503948962017865
         ]
       ], 
       "reviewed-by-human": true
@@ -13077,7 +13117,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          6138089295555010874
+          1171922222789642155
         ]
       ], 
       "reviewed-by-human": true
@@ -13113,7 +13153,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          7109422783042838679
+          1497217426512430423
         ]
       ], 
       "reviewed-by-human": true
@@ -13131,7 +13171,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          12373255510807920217
+          13844842425892729267
         ]
       ], 
       "reviewed-by-human": true
@@ -13140,7 +13180,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14037617966684837344
+          13911546291547825291
         ]
       ], 
       "reviewed-by-human": true
