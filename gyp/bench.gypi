@@ -24,6 +24,7 @@
 
     '../bench/AAClipBench.cpp',
     '../bench/AlternatingColorPatternBench.cpp',
+    '../bench/BezierBench.cpp',
     '../bench/BitmapBench.cpp',
     '../bench/BitmapRectBench.cpp',
     '../bench/BitmapScaleBench.cpp',
@@ -35,6 +36,7 @@
     '../bench/ChecksumBench.cpp',
     '../bench/ChromeBench.cpp',
     '../bench/CmapBench.cpp',
+    '../bench/ColorCubeBench.cpp',
     '../bench/ColorFilterBench.cpp',
     '../bench/ColorPrivBench.cpp',
     '../bench/CoverageBench.cpp',
