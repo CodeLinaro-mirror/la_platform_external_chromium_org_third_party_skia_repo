@@ -14278,9 +14278,10 @@
         ]
       ], 
       "bugs": [
-        2325
+        2443
       ], 
-      "reviewed-by-human": false
+      "ignore-failure": true, 
+      "reviewed-by-human": true
     }, 
     "modecolorfilters_565.png": {
       "allowed-digests": [
