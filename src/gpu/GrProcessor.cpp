@@ -92,8 +92,8 @@ private:
     }
 };
 
-int32_t GrBackendProcessorFactory::fCurrEffectClassID =
-        GrBackendProcessorFactory::kIllegalEffectClassID;
+int32_t GrBackendProcessorFactory::fCurrProcessorClassID =
+        GrBackendProcessorFactory::kIllegalProcessorClassID;
 
 ///////////////////////////////////////////////////////////////////////////////
 
@@ -173,5 +173,18 @@ bool GrProcessor::InvariantOutput::validPreMulColor() const {
 
 void GrFragmentProcessor::addCoordTransform(const GrCoordTransform* transform) {
     fCoordTransforms.push_back(transform);
-    SkDEBUGCODE(transform->setInEffect();)
+    SkDEBUGCODE(transform->setInProcessor();)
+}
+
+bool GrFragmentProcessor::hasSameTransforms(const GrFragmentProcessor& that) const {
+    if (fCoordTransforms.count() != that.fCoordTransforms.count()) {
+        return false;
+    }
+    int count = fCoordTransforms.count();
+    for (int i = 0; i < count; ++i) {
+        if (*fCoordTransforms[i] != *that.fCoordTransforms[i]) {
+            return false;
+        }
+    }
+    return true;
 }
