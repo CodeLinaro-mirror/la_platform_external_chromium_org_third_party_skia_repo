@@ -55,7 +55,7 @@ public:
         return fStyle;
     }
 
-    /** Returns the typeface's intrinsic style attributes. 
+    /** Returns the typeface's intrinsic style attributes.
      *  @deprecated use fontStyle() instead.
      */
     Style style() const {
