@@ -39,6 +39,9 @@ yuv_to_rgb_effect
 # robertphillips - skia:2995
 blurrects
 
+#bsalomon changes after fixing crbug.com/426331
+bitmapfilters
+
 # derekf https://codereview.chromium.org/639523002/
 simpleblurroundrect
 blurrects
@@ -46,42 +49,30 @@ blurcircles
 bleed
 drawbitmapmatrix
 
+# sugoi https://codereview.chromium.org/646213004/
+# New shadow only option in SkDropShadowImageFilter
+dropshadowimagefilter
+
 #bsalomon slight(?) changes after reseting GrContext between GMs
-imageblur_large
-imageblur
 dftext
 megalooper_0x0
 megalooper_1x4
 megalooper_4x1
-imagefiltersbase
 
-# senorblanco https://codereview.chromium.org/644323006/
-# PDF backend now supports image filters
-bitmapsource
-colorfilterimagefilter
-displacement
-dropshadowimagefilter
-imagealphathreshold
-imageblur
-imageblur2
-imageblur_large
-imageblurtiled
-imagefiltersbase
-imagefiltersclipped
-imagefilterscropexpand
-imagefilterscropped
-imagefiltersgraph
-imagefiltersscaled
-imagemagnifier
-imageresizetiled
-lighting
-matrixconvolution
-matriximagefilter
-morphology
-offsetimagefilter
-pictureimagefilter
-resizeimagefilter
-spritebitmap
-testimagefilters
-tileimagefilter
-xfermodeimagefilter
+#mtklein/reed: slight image resize fixes
+bitmaprecttest
+bitmapshaders
+downsamplebitmap_checkerboard_none_512_256
+downsamplebitmap_image_none_mandrill_512.png
+downsamplebitmap_text_none_72.00pt
+filterbitmap_checkerboard_192_192
+filterbitmap_image_mandrill_128.png
+filterbitmap_image_mandrill_256.png
+filterbitmap_image_mandrill_512.png
+filterbitmap_image_mandrill_64.png
+filterbitmap_text_10.00pt
+filterbitmap_text_7.00pt
+image-surface
+scaled_tilemode_bitmap
+tilemode_bitmap
+verylargebitmap
