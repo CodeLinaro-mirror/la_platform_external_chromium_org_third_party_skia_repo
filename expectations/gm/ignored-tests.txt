@@ -41,6 +41,7 @@ blurrects
 
 #bsalomon changes after fixing crbug.com/426331
 bitmapfilters
+filterindiabox
 
 # derekf https://codereview.chromium.org/639523002/
 simpleblurroundrect
@@ -52,6 +53,10 @@ drawbitmapmatrix
 # sugoi https://codereview.chromium.org/646213004/
 # New shadow only option in SkDropShadowImageFilter
 dropshadowimagefilter
+
+# senorblanco https://codereview.chromium.org/637283009/
+# quality improvements to imagemagnifier GM
+imagemagnifier
 
 #bsalomon slight(?) changes after reseting GrContext between GMs
 dftext
