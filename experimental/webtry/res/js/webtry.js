@@ -24,8 +24,11 @@
       var embedButton     = document.getElementById('embedButton');
       var code            = document.getElementById('code');
       var output          = document.getElementById('output');
-      var stdout          = document.getElementById('stdout');
+      var outputWrapper   = document.getElementById('output-wrapper');
+      var gpu             = document.getElementById('use-gpu');
       var img             = document.getElementById('img');
+      var imageWidth      = document.getElementById('image-width');
+      var imageHeight     = document.getElementById('image-height');
       var tryHistory      = document.getElementById('tryHistory');
       var parser          = new DOMParser();
       var tryTemplate     = document.getElementById('tryTemplate');
@@ -45,6 +48,11 @@
         sourceSelectByID(sourceId);
       }
 
+      function setIFrameURL() {
+        var url = document.URL;
+        url = url.replace('/c/', '/iframe/');
+        embed.value = '<iframe src="' + url + '" width="740" height="550" style="border: solid #00a 5px; border-radius: 5px;"/>'
+      }
 
       function beginWait() {
         document.body.classList.add('waiting');
@@ -133,6 +141,7 @@
           req.send();
         } else {
           sourceId = 0;
+          chooseSource.classList.remove('show');
         }
       }
 
@@ -144,14 +153,24 @@
         theme: "default",
         lineNumbers: true,
         matchBrackets: true,
+        lineWrapping: true,
         mode: "text/x-c++src",
         indentUnit: 4,
       });
 
-      // Match the initial textarea size.
+      // Match the initial textarea width, but leave the height alone
+      // The css will automatically resize the editor vertically.
       editor.setSize(editor.defaultCharWidth() * code.cols,
-                     editor.defaultTextHeight() * code.rows);
+                     null);
 
+      editor.on('beforeChange', function(instance, changeObj) {
+        var startLine = changeObj.from.line;
+        var endLine = changeObj.to.line;
+
+        for (var i = startLine ; i <= endLine ; i++) {
+          editor.removeLineClass( i, "wrap", "error" );
+        }
+      });
 
       /**
        * Callback when there's an XHR error.
@@ -164,10 +183,10 @@
 
       function clearOutput() {
         output.textContent = "";
-        if (stdout) {
-          stdout.textContent = "";
+        outputWrapper.style.display='none';
+        if (embed) {
+          embed.style.display='none';
         }
-        embed.style.display='none';
       }
 
       /**
@@ -199,9 +218,13 @@
         code.value = body.code;
         editor.setValue(body.code);
         img.src = '/i/'+body.hash+'.png';
+        imageWidth.value = body.width;
+        imageHeight.value = body.height;
+        gpu.checked = body.gpu;
         sourceSelectByID(body.source);
         if (permalink) {
           permalink.href = '/c/' + body.hash;
+          permalink.style.display='inline-block';
         }
       }
 
@@ -215,6 +238,19 @@
         clone.querySelector('.tries').setAttribute('data-try', '/json/' + hash);
         tryHistory.insertBefore(clone, tryHistory.firstChild);
         tryHistory.querySelector('.tries').addEventListener('click', historyClick, true);
+      }
+
+      /**
+       * Callback for when the user clicks on a compile error message
+       *
+       */
+
+      function errorClick() {
+        var line = this.getAttribute('data-line');
+        var col = this.getAttribute('data-col');
+
+        editor.setCursor(line-1,col-1);
+        editor.focus();
       }
 
 
@@ -232,11 +268,41 @@
         // The img is optional and only appears if there is a valid
         // image to display.
         endWait();
-        console.log(e.target.response);
         body = JSON.parse(e.target.response);
-        output.textContent = body.message;
-        if (stdout) {
-          stdout.textContent = body.stdout;
+        if (null != body.compileErrors && body.compileErrors.length) {
+          html = "";
+          for (i = 0 ; i < body.compileErrors.length ; i++) {
+            compileError = body.compileErrors[i];
+
+            err = document.createElement("div");
+            err.className = "compile-error";
+
+            loc = document.createElement("span");
+            loc.className = "error-location";
+            loc.innerHTML = "Line " + compileError.line + ", col " + compileError.column + ": ";
+
+            errorMessage = document.createElement("span");
+            errorMessage.className = "error-mesage";
+            errorMessage.innerHTML = compileError.error;
+
+            err.appendChild(loc);
+            err.appendChild(errorMessage);
+
+            err.setAttribute('data-line', compileError.line);
+            err.setAttribute('data-col', compileError.column);
+
+            output.appendChild(err);
+
+            err.addEventListener('click', errorClick);
+
+            editor.addLineClass( parseInt( compileError.line ) - 1, "wrap", "error" );
+          }
+          outputWrapper.style.display = 'block';
+        } else {
+          output.textContent = body.message;
+          if (body.message) {
+            outputWrapper.style.display = 'block';
+          }
         }
         if (body.hasOwnProperty('img')) {
           img.src = 'data:image/png;base64,' + body.img;
@@ -251,14 +317,13 @@
         }
         if (permalink) {
           permalink.href = '/c/' + body.hash;
+          permalink.style.display = 'inline-block';
         }
         if (embed) {
-          var url = document.URL;
-          url = url.replace('/c/', '/iframe/');
-          embed.value = '<iframe src="' + url + '" width="740" height="550" style="border: solid #00a 5px; border-radius: 5px;"/>'
+          setIFrameURL();
         }
-        if (embedButton && embedButton.hasAttribute('disabled')) {
-          embedButton.removeAttribute('disabled');
+        if (embedButton) {
+          embedButton.style.display = 'inline-block';
         }
       }
 
@@ -272,7 +337,14 @@
         req.overrideMimeType('application/json');
         req.open('POST', '/', true);
         req.setRequestHeader('content-type', 'application/json');
-        req.send(JSON.stringify({'code': editor.getValue(), 'name': workspaceName, 'source': sourceId}));
+        req.send(JSON.stringify({
+          'code': editor.getValue(),
+          'width': parseInt(imageWidth.value),
+          'height': parseInt(imageHeight.value),
+          'name': workspaceName,
+          'source': sourceId,
+          'gpu': gpu.checked
+        }));
       }
       run.addEventListener('click', onSubmitCode);
 
@@ -284,6 +356,8 @@
       if (embedButton) {
         embedButton.addEventListener('click', onEmbedClick);
       }
+
+      setIFrameURL();
 
       // Add the images to the history if we are on a workspace page.
       if (tryHistory && history_) {

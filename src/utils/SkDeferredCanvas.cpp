@@ -210,8 +210,8 @@ protected:
                             SkScalar x, SkScalar y, const SkPaint& paint) SK_OVERRIDE
         {SkASSERT(0);}
     virtual void drawPosText(const SkDraw&, const void* text, size_t len,
-                                const SkScalar pos[], SkScalar constY,
-                                int scalarsPerPos, const SkPaint& paint) SK_OVERRIDE
+                             const SkScalar pos[], int scalarsPerPos,
+                             const SkPoint& offset, const SkPaint& paint) SK_OVERRIDE
         {SkASSERT(0);}
     virtual void drawTextOnPath(const SkDraw&, const void* text,
                                 size_t len, const SkPath& path,
@@ -863,6 +863,43 @@ void SkDeferredCanvas::drawBitmapNine(const SkBitmap& bitmap,
     // covers canvas entirely and dst covers canvas entirely
     AutoImmediateDrawIfNeeded autoDraw(*this, &bitmap, paint);
     this->drawingCanvas()->drawBitmapNine(bitmap, center, dst, paint);
+    this->recordedDrawCommand();
+}
+
+void SkDeferredCanvas::drawImage(const SkImage* image, SkScalar left, SkScalar top,
+                                 const SkPaint* paint) {
+    SkRect imageRect = SkRect::MakeXYWH(left, top,
+        SkIntToScalar(image->width()), SkIntToScalar(image->height()));
+    bool isImageOpaque = image->isOpaque();
+    SkPaintBitmapOpacity pct = isImageOpaque
+            ? kOpaque_SkPaintBitmapOpacity : kUnknown_SkPaintBitmapOpacity;
+
+    if (fDeferredDrawing &&
+        this->isFullFrame(&imageRect, paint) &&
+        (isImageOpaque ||isPaintOpaque(paint, pct))) {
+        this->getDeferredDevice()->skipPendingCommands();
+    }
+
+    AutoImmediateDrawIfNeeded autoDraw(*this, paint);
+    this->drawingCanvas()->drawImage(image, left, top, paint);
+    this->recordedDrawCommand();
+}
+
+void SkDeferredCanvas::drawImageRect(const SkImage* image, const SkRect* src,
+                                     const SkRect& dst,
+                                     const SkPaint* paint) {
+    bool isImageOpaque = image->isOpaque();
+    SkPaintBitmapOpacity pct = isImageOpaque
+            ? kOpaque_SkPaintBitmapOpacity : kUnknown_SkPaintBitmapOpacity;
+
+    if (fDeferredDrawing &&
+        this->isFullFrame(&dst, paint) &&
+        (isImageOpaque || isPaintOpaque(paint, pct))) {
+        this->getDeferredDevice()->skipPendingCommands();
+    }
+
+    AutoImmediateDrawIfNeeded autoDraw(*this, paint);
+    this->drawingCanvas()->drawImageRect(image, src, dst, paint);
     this->recordedDrawCommand();
 }
 

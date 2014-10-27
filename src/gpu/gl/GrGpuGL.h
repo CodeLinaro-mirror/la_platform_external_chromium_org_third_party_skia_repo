@@ -179,10 +179,9 @@ private:
         ~ProgramCache();
 
         void abandon();
-        GrGLProgram* getProgram(const GrGLProgramDesc& desc,
-                                const GrGeometryStage* geometryProcessor,
-                                const GrFragmentStage* colorStages[],
-                                const GrFragmentStage* coverageStages[]);
+        GrGLProgram* getProgram(const GrOptDrawState&,
+                                const GrGLProgramDesc&,
+                                DrawType);
 
     private:
         enum {
@@ -431,7 +430,7 @@ private:
     TriState                    fHWStencilTestEnabled;
 
 
-    GrDrawState::DrawFace       fHWDrawFace;
+    GrOptDrawState::DrawFace    fHWDrawFace;
     TriState                    fHWWriteToColor;
     TriState                    fHWDitherEnabled;
     uint32_t                    fHWBoundRenderTargetUniqueID;
