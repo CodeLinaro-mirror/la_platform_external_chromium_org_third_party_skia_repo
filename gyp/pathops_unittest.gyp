@@ -15,13 +15,13 @@
         'tools.gyp:crash_handler',
       ],
       'sources': [
+        '../src/core/SkTaskGroup.cpp',
         '../tests/PathOpsAngleIdeas.cpp',
         '../tests/PathOpsBattles.cpp',
         '../tests/PathOpsCubicLineIntersectionIdeas.cpp',
         '../tests/PathOpsDebug.cpp',
         '../tests/PathOpsOpLoopThreadedTest.cpp',
         '../tests/skia_test.cpp',
-        '../src/utils/SkTaskGroup.cpp',
       ],
       'conditions': [
         [ 'skia_android_framework == 1', {

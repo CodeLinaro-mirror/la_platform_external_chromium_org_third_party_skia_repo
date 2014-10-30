@@ -28,6 +28,7 @@
     'tests.gypi',
   ],
   'sources': [
+    '../src/core/SkTaskGroup.cpp',
     '../dm/DM.cpp',
     '../dm/DMCpuGMTask.cpp',
     '../dm/DMGpuGMTask.cpp',
@@ -44,8 +45,6 @@
     '../dm/DMUtil.cpp',
     '../dm/DMWriteTask.cpp',
     '../gm/gm.cpp',
-
-    '../src/utils/SkTaskGroup.cpp',
 
     '../src/pipe/utils/SamplePipeControllers.cpp',
     '../src/utils/debugger/SkDebugCanvas.cpp',

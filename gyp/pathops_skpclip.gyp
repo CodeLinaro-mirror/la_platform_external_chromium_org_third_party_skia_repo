@@ -22,9 +22,9 @@
         'tools.gyp:resources',
       ],
       'sources': [
+        '../src/core/SkTaskGroup.cpp',
 		'../tests/PathOpsDebug.cpp',
         '../tests/PathOpsSkpClipTest.cpp',
-        '../src/utils/SkTaskGroup.cpp',
       ],
       'conditions': [
         [ 'skia_android_framework == 1', {

@@ -9,6 +9,7 @@
 #define GrDrawTarget_DEFINED
 
 #include "GrClipData.h"
+#include "GrClipMaskManager.h"
 #include "GrContext.h"
 #include "GrDrawState.h"
 #include "GrIndexBuffer.h"
@@ -504,6 +505,9 @@ public:
                           const GrDeviceCoordTexture* dstCopy) {
         this->onDrawPaths(pathRange, indices, count, transforms, transformsType, fill, dstCopy);
     }
+
+    void getPathStencilSettingsForFillType(SkPath::FillType, GrStencilSettings*);
+
     ////////////////////////////////////////////////////////////////////////////
 
     /**
@@ -691,15 +695,6 @@ public:
     };
 
     virtual DrawToken getCurrentDrawToken() { return DrawToken(this, 0); }
-
-    // The state of the scissor is controlled by the clip manager, no one else should set
-    // Scissor state
-    struct ScissorState {
-        ScissorState() : fEnabled(false) {}
-        void set(const SkIRect& rect) { fRect = rect; fEnabled = true; }
-        bool    fEnabled;
-        SkIRect fRect;
-    };
 
 protected:
     // Extend access to GrDrawState::convertToPEndeingExec to subclasses.
@@ -931,6 +926,7 @@ private:
 
     // Check to see if this set of draw commands has been sent out
     virtual bool       isIssued(uint32_t drawID) { return true; }
+    virtual GrClipMaskManager* getClipMaskManager() = 0;
 
     enum {
         kPreallocGeoSrcStateStackCnt = 4,
@@ -947,6 +943,38 @@ private:
     GrTraceMarkerSet                                                fStoredTraceMarkers;
 
     typedef SkRefCnt INHERITED;
+};
+
+/*
+ * This class is JUST for clip mask manager.  Everyone else should just use draw target above.
+ */
+class GrClipTarget : public GrDrawTarget {
+public:
+    GrClipTarget(GrContext* context) : INHERITED(context) {
+        fClipMaskManager.setClipTarget(this);
+    }
+
+    /* Clip mask manager needs access to the context.
+     * TODO we only need a very small subset of context in the CMM.
+     */
+    GrContext* getContext() { return INHERITED::getContext(); }
+    const GrContext* getContext() const { return INHERITED::getContext(); }
+
+    /**
+     * Clip Mask Manager(and no one else) needs to clear private stencil bits.
+     * ClipTarget subclass sets clip bit in the stencil buffer. The subclass
+     * is free to clear the remaining bits to zero if masked clears are more
+     * expensive than clearing all bits.
+     */
+    virtual void clearStencilClip(const SkIRect& rect, bool insideClip, GrRenderTarget* = NULL) = 0;
+
+protected:
+    GrClipMaskManager           fClipMaskManager;
+
+private:
+    GrClipMaskManager* getClipMaskManager() { return &fClipMaskManager; }
+
+    typedef GrDrawTarget INHERITED;
 };
 
 #endif

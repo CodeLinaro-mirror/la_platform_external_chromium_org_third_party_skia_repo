@@ -15,22 +15,26 @@ class SkiaBuildbotDesktopPage(page_module.Page):
         url=url,
         page_set=page_set,
         credentials_path='data/credentials.json')
-    self.user_agent_type = 'tablet'
-    self.archive_data_file = 'data/skia_vnexpress_nexus10.json'
+    self.user_agent_type = 'mobile'
+    self.archive_data_file = 'data/skia_wikipedia_galaxynexus.json'
+
+  def RunNavigateSteps(self, action_runner):
+    action_runner.NavigateToPage(self)
+    action_runner.Wait(5)
 
 
-class SkiaVnexpressNexus10PageSet(page_set_module.PageSet):
+class SkiaWikipediaGalaxynexusPageSet(page_set_module.PageSet):
 
   """ Pages designed to represent the median, not highly optimized web """
 
   def __init__(self):
-    super(SkiaVnexpressNexus10PageSet, self).__init__(
-      user_agent_type='tablet',
-      archive_data_file='data/skia_vnexpress_nexus10.json')
+    super(SkiaWikipediaGalaxynexusPageSet, self).__init__(
+      user_agent_type='mobile',
+      archive_data_file='data/skia_wikipedia_galaxynexus.json')
 
     urls_list = [
-      # Why: from Tom W's list
-      'http://vnexpress.net/',
+      # Why: #6 Alexa most visited worldwide; from robertphillips
+      'http://en.m.wikipedia.org/wiki/List_of_The_X-Files_episodes#section_2',
     ]
 
     for url in urls_list:

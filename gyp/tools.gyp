@@ -160,12 +160,12 @@
       'target_name': 'skpdiff',
       'type': 'executable',
       'sources': [
+        '../src/core/SkTaskGroup.cpp',
         '../tools/skpdiff/skpdiff_main.cpp',
         '../tools/skpdiff/SkDiffContext.cpp',
         '../tools/skpdiff/SkImageDiffer.cpp',
         '../tools/skpdiff/SkPMetric.cpp',
         '../tools/skpdiff/skpdiff_util.cpp',
-        '../src/utils/SkTaskGroup.cpp',
       ],
       'include_dirs': [
         '../src/core/', # needed for SkTLList.h
