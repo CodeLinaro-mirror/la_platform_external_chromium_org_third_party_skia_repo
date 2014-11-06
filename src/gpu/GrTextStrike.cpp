@@ -50,7 +50,7 @@ GrFontCache::~GrFontCache() {
     }
     fGpu->unref();
 #if FONT_CACHE_STATS
-      GrPrintf("Num purges: %d\n", g_PurgeCount);
+      SkDebugf("Num purges: %d\n", g_PurgeCount);
 #endif
 }
 
@@ -126,7 +126,7 @@ GrPlot* GrFontCache::addToAtlas(GrMaskFormat format, GrAtlas::ClientPlotUsage* u
     if (NULL == fAtlases[atlasIndex]) {
         SkISize textureSize = SkISize::Make(GR_ATLAS_TEXTURE_WIDTH,
                                             GR_ATLAS_TEXTURE_HEIGHT);
-        fAtlases[atlasIndex] = SkNEW_ARGS(GrAtlas, (fGpu, config, kNone_GrTextureFlags,
+        fAtlases[atlasIndex] = SkNEW_ARGS(GrAtlas, (fGpu, config, kNone_GrSurfaceFlags,
                                                     textureSize,
                                                     GR_NUM_PLOTS_X,
                                                     GR_NUM_PLOTS_Y,
@@ -236,7 +236,7 @@ GrTextStrike::GrTextStrike(GrFontCache* cache, const GrFontDescKey* key) : fPool
     fFontCache = cache;     // no need to ref, it won't go away before we do
 
 #ifdef SK_DEBUG
-//    GrPrintf(" GrTextStrike %p %d\n", this, gCounter);
+//    SkDebugf(" GrTextStrike %p %d\n", this, gCounter);
     gCounter += 1;
 #endif
 }
@@ -251,7 +251,7 @@ GrTextStrike::~GrTextStrike() {
 
 #ifdef SK_DEBUG
     gCounter -= 1;
-//    GrPrintf("~GrTextStrike %p %d\n", this, gCounter);
+//    SkDebugf("~GrTextStrike %p %d\n", this, gCounter);
 #endif
 }
 

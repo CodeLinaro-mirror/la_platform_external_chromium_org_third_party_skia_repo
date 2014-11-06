@@ -18,6 +18,9 @@
 
 class SkPicture;
 
+// Set to 0 to disable caching of hoisted layers
+#define GR_CACHE_HOISTED_LAYERS 0
+
 // The layer cache listens for these messages to purge picture-related resources.
 struct GrPictureDeletedMessage {
     uint32_t pictureID;
@@ -27,16 +30,44 @@ struct GrPictureDeletedMessage {
 // plot may be used to store layers from multiple pictures.
 struct GrPictureInfo {
 public:
+    static const int kNumPlots = 4;
+
     // for SkTDynamicHash - just use the pictureID as the hash key
     static const uint32_t& GetKey(const GrPictureInfo& pictInfo) { return pictInfo.fPictureID; }
     static uint32_t Hash(const uint32_t& key) { return SkChecksum::Mix(key); }
 
     // GrPictureInfo proper
-    GrPictureInfo(uint32_t pictureID) : fPictureID(pictureID) { }
+    GrPictureInfo(uint32_t pictureID) : fPictureID(pictureID) { 
+#if !GR_CACHE_HOISTED_LAYERS
+        memset(fPlotUses, 0, sizeof(fPlotUses)); 
+#endif
+    }
+
+#if !GR_CACHE_HOISTED_LAYERS
+    void incPlotUsage(int plotID) {
+        SkASSERT(plotID < kNumPlots);
+        fPlotUses[plotID]++;
+    }
+
+    void decPlotUsage(int plotID) {
+        SkASSERT(plotID < kNumPlots);
+        SkASSERT(fPlotUses[plotID] > 0);
+        fPlotUses[plotID]--;
+    }
+
+    int plotUsage(int plotID) const { 
+        SkASSERT(plotID < kNumPlots);
+        return fPlotUses[plotID];
+    }
+#endif
 
     const uint32_t fPictureID;
-
     GrAtlas::ClientPlotUsage  fPlotUsage;
+
+#if !GR_CACHE_HOISTED_LAYERS
+private:
+    int fPlotUses[kNumPlots];
+#endif
 };
 
 // GrCachedLayer encapsulates the caching information for a single saveLayer.
@@ -208,10 +239,20 @@ public:
                                      const SkMatrix& ctm,
                                      const SkPaint* paint);
 
-    // Inform the cache that layer's cached image is now required. 
-    // Return true if the layer must be re-rendered. Return false if the
-    // layer was found in the cache and can be reused.
-    bool lock(GrCachedLayer* layer, const GrTextureDesc& desc, bool dontAtlas);
+    // Attempt to place 'layer' in the atlas. Return true on success; false on failure.
+    // When true is returned, 'needsRendering' will indicate if the layer must be (re)drawn.
+    // Additionally, the GPU resources will be locked.
+    bool tryToAtlas(GrCachedLayer* layer, const GrSurfaceDesc& desc, bool* needsRendering);
+
+    // Attempt to lock the GPU resources required for a layer. Return true on success;
+    // false on failure. When true is returned 'needsRendering' will indicate if the
+    // layer must be (re)drawn.
+    // Note that atlased layers should already have been locked and rendered so only
+    // free floating layers will have 'needsRendering' set.
+    // Currently, this path always uses a new scratch texture for non-Atlased layers
+    // and (thus) doesn't cache anything. This can yield a lot of re-rendering.
+    // TODO: allow rediscovery of free-floating layers that are still in the resource cache.
+    bool lock(GrCachedLayer* layer, const GrSurfaceDesc& desc, bool* needsRendering);
 
     // addUse is just here to keep the API symmetric
     void addUse(GrCachedLayer* layer) { layer->addUse(); }
@@ -233,6 +274,14 @@ public:
 
 #ifdef SK_DEVELOPER
     void writeLayersToDisk(const SkString& dirName);
+#endif
+
+    static bool PlausiblyAtlasable(int width, int height) {
+        return width <= kPlotWidth && height <= kPlotHeight;
+    }
+
+#if !GR_CACHE_HOISTED_LAYERS
+    void purgeAll();
 #endif
 
 private:
@@ -277,14 +326,8 @@ private:
                                const SkIRect& bounds, const SkMatrix& ctm, 
                                const SkPaint* paint);
 
-    void purgeAll();
-
     // Remove all the layers (and unlock any resources) associated with 'pictureID'
     void purge(uint32_t pictureID);
-
-    static bool PlausiblyAtlasable(int width, int height) {
-        return width <= kPlotWidth && height <= kPlotHeight;
-    }
 
     void purgePlot(GrPlot* plot);
 

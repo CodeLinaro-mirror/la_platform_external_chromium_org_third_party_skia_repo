@@ -2251,7 +2251,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          6954981046543075934
+          7701873715306298538
         ]
       ], 
       "ignore-failure": false, 
@@ -2723,6 +2723,33 @@
       ], 
       "reviewed-by-human": true
     }, 
+    "colortype_xfermodes_565.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          16891970912659396410
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "colortype_xfermodes_8888.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          1820440423979520689
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "colortype_xfermodes_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          14003545026692855193
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
     "complexclip2_565.png": {
       "allowed-digests": [
         [
@@ -3079,7 +3106,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          3141607460059164885
+          8228032421559714837
         ]
       ], 
       "reviewed-by-human": true
@@ -3306,6 +3333,60 @@
         [
           "bitmap-64bitMD5", 
           2623304109209673201
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_aa_565.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          11623479184630456313
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_aa_8888.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          6273184623961142863
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_aa_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          15886503651139767549
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_bw_565.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          6371376355209234103
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_bw_8888.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          7974128150358619523
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_bw_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          15186506085375166789
         ]
       ], 
       "reviewed-by-human": true
@@ -4660,7 +4741,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          1821325695757397620
+          6653149078790784803
         ]
       ], 
       "reviewed-by-human": true
@@ -4669,7 +4750,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          13605807214433697
+          7308045438196578573
         ]
       ], 
       "reviewed-by-human": true
@@ -4678,7 +4759,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          13605807214433697
+          7308045438196578573
         ]
       ], 
       "reviewed-by-human": true
@@ -7266,7 +7347,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          2901180190490984309
+          13768174956949374678
         ]
       ], 
       "ignore-failure": false, 
@@ -7806,10 +7887,10 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          10490693310135040310
+          7565584286650315350
         ]
       ], 
-      "reviewed-by-human": false
+      "reviewed-by-human": true
     }, 
     "quadclosepath_565.png": {
       "allowed-digests": [
@@ -8002,7 +8083,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          11993275834491313480
+          17664189671911970633
         ]
       ], 
       "reviewed-by-human": true
@@ -8998,7 +9079,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          13167360275956341018
+          992839478642869224
         ]
       ], 
       "reviewed-by-human": true

@@ -449,7 +449,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          14822676243771102497
+          14351262937459160208
         ]
       ], 
       "reviewed-by-human": true
@@ -3770,6 +3770,33 @@
       ], 
       "reviewed-by-human": false
     }, 
+    "colortype_xfermodes_565.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          17435008916792220362
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "colortype_xfermodes_8888.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          14274423047088839706
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "colortype_xfermodes_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          1917982986533539841
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
     "complexclip2_565.png": {
       "allowed-digests": [
         [
@@ -3910,7 +3937,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16512020621587163973
+          6140703631979398607
         ]
       ], 
       "reviewed-by-human": true
@@ -4604,6 +4631,60 @@
         2667
       ], 
       "ignore-failure": true, 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_aa_565.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          11623479184630456313
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_aa_8888.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          6273184623961142863
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_aa_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          6287753699111483236
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_bw_565.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          6371376355209234103
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_bw_8888.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          7974128150358619523
+        ]
+      ], 
+      "reviewed-by-human": true
+    }, 
+    "dashing5_bw_gpu.png": {
+      "allowed-digests": [
+        [
+          "bitmap-64bitMD5", 
+          10671864751655202970
+        ]
+      ], 
       "reviewed-by-human": true
     }, 
     "dashing_565.png": {
@@ -9690,7 +9771,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          3689293567723525719
+          4148524317925232672
         ]
       ], 
       "reviewed-by-human": true
@@ -10059,7 +10140,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          12746925368893478736
+          367385700142016292
         ]
       ], 
       "reviewed-by-human": true
@@ -10137,7 +10218,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          6491013843700648544
+          9899883357802485638
         ]
       ], 
       "ignore-failure": false, 
@@ -10258,7 +10339,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          10944501235148571327
+          7738303832147535133
         ]
       ], 
       "reviewed-by-human": true
@@ -10653,7 +10734,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          11445920146988413587
+          3799536906660272014
         ]
       ], 
       "reviewed-by-human": true
@@ -10855,7 +10936,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          17112643490944566806
+          13912712012247817269
         ]
       ], 
       "reviewed-by-human": true
@@ -12008,7 +12089,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          12376246715763899370
+          10161683004621310
         ]
       ], 
       "reviewed-by-human": true
@@ -12742,7 +12823,7 @@
       "allowed-digests": [
         [
           "bitmap-64bitMD5", 
-          16893666949631983554
+          14803370284629657398
         ]
       ], 
       "reviewed-by-human": true

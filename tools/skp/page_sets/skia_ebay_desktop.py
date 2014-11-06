@@ -18,20 +18,17 @@ class SkiaBuildbotDesktopPage(page_module.Page):
     self.user_agent_type = 'desktop'
     self.archive_data_file = 'data/skia_ebay_desktop.json'
 
-  def RunSmoothness(self, action_runner):
-    action_runner.ScrollElement()
-
   def RunNavigateSteps(self, action_runner):
     action_runner.NavigateToPage(self)
-    action_runner.Wait(15)
+    action_runner.Wait(5)
 
 
-class EbayDesktopPageSet(page_set_module.PageSet):
+class SkiaEbayDesktopPageSet(page_set_module.PageSet):
 
   """ Pages designed to represent the median, not highly optimized web """
 
   def __init__(self):
-    super(EbayDesktopPageSet, self).__init__(
+    super(SkiaEbayDesktopPageSet, self).__init__(
       user_agent_type='desktop',
       archive_data_file='data/skia_ebay_desktop.json')
 

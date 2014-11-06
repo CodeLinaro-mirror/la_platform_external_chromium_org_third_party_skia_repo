@@ -24,15 +24,15 @@ class SkiaBuildbotDesktopPage(page_module.Page):
 
   def RunNavigateSteps(self, action_runner):
     action_runner.NavigateToPage(self)
-    action_runner.Wait(60)
+    action_runner.Wait(15)
 
 
-class GmailthreadDesktopPageSet(page_set_module.PageSet):
+class SkiaGmailthreadDesktopPageSet(page_set_module.PageSet):
 
   """ Pages designed to represent the median, not highly optimized web """
 
   def __init__(self):
-    super(GmailthreadDesktopPageSet, self).__init__(
+    super(SkiaGmailthreadDesktopPageSet, self).__init__(
       user_agent_type='desktop',
       archive_data_file='data/skia_gmailthread_desktop.json')
 

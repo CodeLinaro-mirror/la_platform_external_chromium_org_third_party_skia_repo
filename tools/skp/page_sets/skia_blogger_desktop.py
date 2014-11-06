@@ -18,21 +18,17 @@ class SkiaBuildbotDesktopPage(page_module.Page):
     self.user_agent_type = 'desktop'
     self.archive_data_file = 'data/skia_blogger_desktop.json'
 
-  def RunSmoothness(self, action_runner):
-    action_runner.ScrollElement()
-
   def RunNavigateSteps(self, action_runner):
     action_runner.NavigateToPage(self)
-    action_runner.NavigateToPage(self)
-    action_runner.Wait(60)
+    action_runner.Wait(15)
 
 
-class BloggerDesktopPageSet(page_set_module.PageSet):
+class SkiaBloggerDesktopPageSet(page_set_module.PageSet):
 
   """ Pages designed to represent the median, not highly optimized web """
 
   def __init__(self):
-    super(BloggerDesktopPageSet, self).__init__(
+    super(SkiaBloggerDesktopPageSet, self).__init__(
       user_agent_type='desktop',
       archive_data_file='data/skia_blogger_desktop.json')
 
